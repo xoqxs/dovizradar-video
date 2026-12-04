@@ -19,3 +19,4 @@
 | 2026-11-25 | meyveler | Fruits, Who Is Hiding? | af_heart | https://youtu.be/KN5Tp9FMi7k | https://youtube.com/shorts/YfM_S6Lo1w8 | yayınlandı |
 
 Not 2026-11-25: YouTube yükleme formundaki soru artık "Yapay zeka kullanımı" (yapay zekayla üretilen, videonun odağı olan müzik dahil). Ses Kokoro TTS ile söylendiği için dürüstlük gereği "Evet" seçildi (yalnızca etiket ekler). Kadir Bey "Hayır" isterse görev metni güncellenmeli.
+| 2026-12-04 | uçan şeyler (gökyüzü) | Up, Up, Who Can Fly? | af_heart | https://youtu.be/7q1IxMQu2yY | https://youtube.com/shorts/HkUc1h_glYI | yayınlandı |
